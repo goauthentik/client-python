@@ -73,6 +73,7 @@ Name | Type | Description | Notes
 **fields** | [**List[StagePrompt]**](StagePrompt.md) |  | 
 **to** | **str** |  | 
 **final_redirect** | **bool** |  | [optional] [default to False]
+**continuous_login_hold** | **bool** |  | [optional] 
 **application_name** | **str** |  | [optional] 
 **application_launch_url** | **str** |  | [optional] 
 **invalidation_flow_url** | **str** |  | [optional] 

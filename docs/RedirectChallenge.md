@@ -11,6 +11,7 @@ Name | Type | Description | Notes
 **response_errors** | **Dict[str, List[ErrorDetail]]** |  | [optional] 
 **to** | **str** |  | 
 **final_redirect** | **bool** |  | [optional] [default to False]
+**continuous_login_hold** | **bool** |  | [optional] 
 
 ## Example
 

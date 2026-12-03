@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **cancel_url** | **str** |  | 
 **layout** | [**ContextualFlowInfoLayoutEnum**](ContextualFlowInfoLayoutEnum.md) |  | 
 **messages** | [**List[FlowMessage]**](FlowMessage.md) |  | [optional] 
+**continuous_login_hold** | **bool** |  | [optional] 
 
 ## Example
 
